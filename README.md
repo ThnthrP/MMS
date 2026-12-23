@@ -3,7 +3,7 @@
 A web-based manpower management platform for **Experteam Co., Ltd.**, supporting
 offshore/onshore workforce planning, training & certification compliance,
 medical records, client-side requirement matching, approval workflows, and
-mobilization tracking for oil & gas clients (Chevron and others).
+mobilization tracking for oil & gas clients.
 
 The system has two parts:
 
@@ -32,7 +32,7 @@ and medical compliance tracking for every worker.
 
 | Client | Status |
 |--------|--------|
-| Chevron | Live: training matrix, records, and % match in production use |
+| Client A | Live: training matrix, records, and % match in production use |
 | Other clients | Supported by the data model; waiting for HR to map each client's course names to the shared catalog |
 
 ### Multi-client training model
@@ -71,8 +71,8 @@ The same code base runs as two deployments, configured only through `.env`:
 | MMS Multi-client (planned) | `VITE_CLIENT_MODE=multi` | A client selector in the navbar; project-related pages show only the selected client. Trainings shows a ✓ column per client |
 
 The setting lives in `frontend/src/config/clientMode.js`; client order
-(Chevron · Erawan · PTT · Valeura) and name matching (aliases such as
-PTT = PTTEP) are in `frontend/src/utils/clientMode.js`. It only changes what
+(Client A · B · C · D) and name matching (aliases) are in
+`frontend/src/utils/clientMode.js`. It only changes what
 the UI shows; restricting users to their own clients (`UserClientAccess`) must
 be enforced in the API.
 
@@ -743,7 +743,7 @@ MMS/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/expt-software/MMS.git
+git clone https://github.com/ThnthrP/MMS.git
 cd MMS
 ```
 
